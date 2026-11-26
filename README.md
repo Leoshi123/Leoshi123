@@ -25,7 +25,7 @@ Estudiante de programación enfocado en construir bases sólidas. Estudiando Ing
 
 ```json
 {
-  "languages":   ["C", "C++", "Java", "Python", "JavaScript", "PHP"],
+  "languages":   ["C", "C++", "Java", "Python", "JavaScript", "PHP", "Dart", "Kotlin"],
   "web":        ["HTML", "CSS"],
   "databases":  ["MySQL"],
   "learning":  ["IA", "Machine Learning", "Arquitectura"]
@@ -45,6 +45,8 @@ Estudiante de programación enfocado en construir bases sólidas. Estudiando Ing
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30"/> MySQL
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30"/> HTML
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30"/> CSS
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="30"/> Dart
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="30"/> Kotlin
 
 ### Herramientas IA
 
@@ -68,8 +70,9 @@ Estudiante de programación enfocado en construir bases sólidas. Estudiando Ing
 
 | Proyecto | Descripción |
 |----------|-------------|
-| [AIGatekeeper](https://github.com/Leoshi123/AIGatekeeper) | 🛡️ Middleware de seguridad para agentes de IA. Detecta +60 vulnerabilidades, limpiador de metadatos y secretos, MCP Server integrado. |
-| [leoshi-blogges](https://github.com/Leoshi123/leoshi-blogges) | 📝 Blog personal desarrollado con tecnologías modernas. |
+| [AIGatekeeper](https://github.com/Leoshi123/AIGatekeeper) | 🛡️ Middleware de seguridad para agentes de IA: detecta prompt injection y código zombi, limpia metadatos sensibles y ofrece CLI con push seguro. CI + cobertura. |
+| [LeoIDE](https://github.com/Leoshi123/LeoIDE) | 📱 IDE móvil para Android que compila C/C++, Python, PHP y Web de forma nativa. Sin publicidad ni telemetría. (Dart, C++, Kotlin) |
+| [Telemetry System](https://github.com/Leoshi123/Telemetry-System-with-Hardware-and-Window-Monitoring-TSWH-) | 📊 Monitor de hardware y ventana: uso de CPU/memoria, app activa y FPS en tiempo real. (Python) |
 
 ---
 
